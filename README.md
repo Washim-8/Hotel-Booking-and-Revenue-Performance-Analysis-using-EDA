@@ -1,27 +1,28 @@
-# 🏨 Hotel Booking & Revenue Performance Analysis Using EDA
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=0F766E&center=true&vCenter=true&width=750&lines=Turning+Hotel+Booking+Data+into+Business+Insights;Exploratory+Data+Analysis+with+Python;Understanding+Cancellations%2C+Revenue+%26+Seasonality;Data-Driven+Decisions+for+Hotel+Management](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=21\&pause=1000\&color=0F766E\&center=true\&vCenter=true\&width=750\&lines=Turning+Hotel+Booking+Data+into+Business+Insights;Exploratory+Data+Analysis+with+Python;Understanding+Cancellations%2C+Revenue+%26+Seasonality;Data-Driven+Decisions+for+Hotel+Management)" alt="Typing SVG" />
-\</p>
+<h1 align="center">🏨 Hotel Booking & Revenue Performance Analysis Using EDA</h1>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-Data%20Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Data%20Analysis-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Project-EDA-0F766E?style=for-the-badge](https://img.shields.io/badge/Project-EDA-0F766E?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Domain-Hospitality-orange?style=for-the-badge](https://img.shields.io/badge/Domain-Hospitality-orange?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=0F766E&center=true&vCenter=true&width=750&lines=Turning+Hotel+Booking+Data+into+Business+Insights;Exploratory+Data+Analysis+with+Python;Understanding+Cancellations%2C+Revenue+%26+Seasonality" alt="Typing SVG" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Washim-8/Hotel-Booking-and-Revenue-Performance-Analysis-using-EDA](https://github.com/Washim-8/Hotel-Booking-and-Revenue-Performance-Analysis-using-EDA)">
-&#x20;   \<img src="[https://img.shields.io/github/stars/Washim-8/Hotel-Booking-and-Revenue-Performance-Analysis-using-EDA?style=social](https://img.shields.io/github/stars/Washim-8/Hotel-Booking-and-Revenue-Performance-Analysis-using-EDA?style=social)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Washim-8/Hotel-Booking-and-Revenue-Performance-Analysis-using-EDA/network/members](https://github.com/Washim-8/Hotel-Booking-and-Revenue-Performance-Analysis-using-EDA/network/members)">
-&#x20;   \<img src="[https://img.shields.io/github/forks/Washim-8/Hotel-Booking-and-Revenue-Performance-Analysis-using-EDA?style=social](https://img.shields.io/github/forks/Washim-8/Hotel-Booking-and-Revenue-Performance-Analysis-using-EDA?style=social)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Data%20Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Project-EDA-0F766E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Domain-Hospitality-orange?style=for-the-badge" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,jupyter,git,github,vscode](https://skillicons.dev/icons?i=python,jupyter,git,github,vscode)" />
-\</p>
+<p align="center">
+  <a href="https://github.com/Washim-8/Hotel-Booking-and-Revenue-Performance-Analysis-using-EDA">
+    <img src="https://img.shields.io/github/stars/Washim-8/Hotel-Booking-and-Revenue-Performance-Analysis-using-EDA?style=social" />
+  </a>
+  <a href="https://github.com/Washim-8/Hotel-Booking-and-Revenue-Performance-Analysis-using-EDA/network/members">
+    <img src="https://img.shields.io/github/forks/Washim-8/Hotel-Booking-and-Revenue-Performance-Analysis-using-EDA?style=social" />
+  </a>
+</p>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,anaconda,git,github,vscode" />
+</p>
 
 ---
 
@@ -364,37 +365,6 @@ jupyter notebook
 
 Open `Hotel_Booking_EDA_with_outputs.ipynb` and execute the notebook cells sequentially.
 
----
-
-## 📸 Screenshots & Project Demo
-
-Suggested screenshots to add:
-
-| Screenshot                  | Description                               |
-| --------------------------- | ----------------------------------------- |
-| `dataset-overview.png`      | Initial dataset exploration               |
-| `data-cleaning.png`         | Missing values and duplicate handling     |
-| `kpi-dashboard.png`         | Overall hotel performance                 |
-| `cancellation-analysis.png` | Cancellation patterns                     |
-| `revenue-analysis.png`      | Hotel revenue comparisons                 |
-| `seasonal-analysis.png`     | Monthly ADR and revenue trends            |
-| `correlation-heatmap.png`   | Relationships between numerical variables |
-| `business-insights.png`     | Final analytical findings                 |
-
-Example Markdown:
-
-```markdown
-## 📸 Project Preview
-
-![KPI Analysis](screenshots/kpi-dashboard.png)
-
-![Cancellation Analysis](screenshots/cancellation-analysis.png)
-
-![Revenue Analysis](screenshots/revenue-analysis.png)
-
-![Correlation Heatmap](screenshots/correlation-heatmap.png)
-```
-
 ### 🎬 Project Demo GIF Ideas
 
 1. Raw dataset to cleaned dataset transformation.
@@ -427,11 +397,30 @@ Example Markdown:
 
 ---
 
-## 👨‍💻 About the Developer
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=0F766E&center=true&vCenter=true&width=700&lines=Washim+Shaikh;AI%2FML+%7C+Computer+Vision;Full-Stack+Development;Building+Practical+AI+Applications](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=18\&pause=1200\&color=0F766E\&center=true\&vCenter=true\&width=700\&lines=Washim+Shaikh;AI%2FML+%7C+Computer+Vision;Full-Stack+Development;Building+Practical+AI+Applications)" />
-\</p>
+<h2 align="center">👨‍💻 About the Developer</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=0F766E&center=true&vCenter=true&width=700&lines=Washim+Shaikh;AI%2FML+%7C+Computer+Vision;Full-Stack+Development;Building+Practical+AI+Applications" alt="Developer introduction" />
+</p>
+
+<p align="center">
+  <a href="https://washims-portfolio.onrender.com/">
+    <img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/washim-shaikh/">
+    <img src="https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Washim-8">
+    <img src="https://img.shields.io/badge/GitHub-0F766E?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:washimshaikh33@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://washims-portfolio.onrender.com/resume/washim-shaikh-resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-0F766E?style=for-the-badge&logo=readthedocs&logoColor=white" />
+  </a>
+</p>
 
 I'm **Washim Shaikh**, a Computer Science Engineer based in Bengaluru, India, with a strong interest in **Artificial Intelligence, Machine Learning, Computer Vision, Data Analytics, and Full-Stack Development**.
 
@@ -453,7 +442,7 @@ My experience spans AI/ML workflows, computer vision, web application developmen
 
 | Category              | Skills                                                    |
 | --------------------- | --------------------------------------------------------- |
-| Programming           | Python, JavaScript                                        |
+| Programming           | Python, Java, C, C++, JavaScript                          |
 | Web Development       | HTML, CSS, JavaScript, PHP, React, Next.js                |
 | Backend & APIs        | Flask, FastAPI, Django                                    |
 | AI & Machine Learning | TensorFlow, PyTorch, scikit-learn, XGBoost                |
@@ -530,11 +519,24 @@ Bearys Institute of Technology, Mangalore · Visvesvaraya Technological Universi
 
 ---
 
-## 📬 Connect With Me
+<h2 align="center">📬 Connect With Me</h2>
 
-\<p align="center">   \<a href="[https://washims-portfolio.onrender.com/](https://washims-portfolio.onrender.com/)">     \<img src="[https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/washim-shaikh/](https://www.linkedin.com/in/washim-shaikh/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Washim-8](https://github.com/Washim-8)">     \<img src="[https://img.shields.io/badge/GitHub-0F766E?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0F766E?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="mailto\:washimshaikh33\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-0F766E?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://washims-portfolio.onrender.com/resume/washim-shaikh-resume.pdf](https://washims-portfolio.onrender.com/resume/washim-shaikh-resume.pdf)">     \<img src="[https://img.shields.io/badge/Resume-0F766E?style=for-the-badge&logo=readthedocs&logoColor=white](https://img.shields.io/badge/Resume-0F766E?style=for-the-badge\&logo=readthedocs\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://washims-portfolio.onrender.com/">
+    <img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/washim-shaikh/">
+    <img src="https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Washim-8">
+    <img src="https://img.shields.io/badge/GitHub-0F766E?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:washimshaikh33@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-- **Email:** [washimshaikh33@gmail.com](mailto\:washimshaikh33@gmail.com)
+- **Email:** [washimshaikh33@gmail.com](mailto:washimshaikh33@gmail.com)
 - **GitHub:** [Washim-8](https://github.com/Washim-8)
 - **LinkedIn:** [Washim Shaikh](https://www.linkedin.com/in/washim-shaikh/)
 - **Portfolio:** [washims-portfolio.onrender.com](https://washims-portfolio.onrender.com/)
@@ -543,18 +545,22 @@ Bearys Institute of Technology, Mangalore · Visvesvaraya Technological Universi
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Washim-8&show_icons=true&include_all_commits=true&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api?username=Washim-8\&show_icons=true\&include_all_commits=true\&hide_border=true\&theme=default)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Washim-8&layout=compact&langs_count=8&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api/top-langs/?username=Washim-8\&layout=compact\&langs_count=8\&hide_border=true\&theme=default)" /> \</p>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Washim-8&show_icons=true&include_all_commits=true&hide_border=true&theme=default" alt="GitHub statistics">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Washim-8&layout=compact&langs_count=8&hide_border=true&theme=default" alt="Most used languages">
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Washim-8&theme=default&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Washim-8\&theme=default\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Washim-8&theme=default&hide_border=true" alt="GitHub contribution streak">
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<b>Turning Data into Insights. Insights into Decisions.\</b>
-&#x20; \<br>
-&#x20; Built with Python, curiosity, and a passion for data analytics.
-\</p>
+<p align="center">
+  <b>Turning Data into Insights. Insights into Decisions.</b><br>
+  Built with Python, curiosity, and a passion for data analytics.
+</p>
 
-\<p align="center">
-&#x20; If you find this project useful, consider giving the repository a ⭐.
-\</p>
+<p align="center">
+  If you find this project useful, consider giving the repository a ⭐.
+</p>
